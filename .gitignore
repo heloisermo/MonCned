@@ -32,3 +32,12 @@ Thumbs.db
 # Cahier des charges privé
 /CahierDesCharges.txt
 /docs/CAHIER_DES_CHARGES.txt
+
+# Documents scolaires importés : conserver localement, hors dépôt public
+/data/samples/*
+!/data/samples/.gitkeep
+
+# Artefacts TypeScript/Vite
+*.tsbuildinfo
+/apps/web/vite.config.js
+/apps/web/vite.config.d.ts
