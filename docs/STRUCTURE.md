@@ -1,17 +1,17 @@
-﻿# Structure du dépôt
+# Repository Structure
 
-Le dépôt est organisé en espaces applicatifs (`apps`), composants partagés (`packages`), documentation, scripts et données de benchmark. Les dossiers sont des points de départ : les choix techniques restent à valider dans la phase de faisabilité.
+The repository separates applications, shared packages, documentation, scripts, and evaluation data. Some directories are planned scaffolding; their implementation choices remain subject to feasibility work.
 
 ## Applications
 
-- `apps/web/` : interface utilisateur (lecteur, bibliothèque, espace parent).
-- `apps/api/` : backend local et orchestration des traitements.
-- `packages/shared/` : types et contrats partagés entre applications.
+- `apps/web/` — user interface for the reader, library, and parent workspace.
+- `apps/api/` — planned local backend and document-processing orchestration.
+- `packages/shared/` — planned types and contracts shared across applications.
 
-## Données et évaluations
+## Data and evaluation
 
-- `data/samples/` : exemples fictifs ou libres de droits uniquement.
-- `benchmarks/datasets/` : textes de test et corpus dont l'utilisation est autorisée.
-- `benchmarks/results/` : mesures et résultats de benchmark.
+- `data/samples/` — local sample files only; do not commit protected learning materials.
+- `benchmarks/datasets/` — test texts and datasets whose use is authorized.
+- `benchmarks/results/` — local evaluation measurements and results.
 
-Ne pas ajouter de documents CNED protégés, de données personnelles d'enfants, de modèles volumineux ou de fichiers générés à l'historique Git sans vérifier les droits et le besoin. Les documents de la famille restent dans un stockage local dédié à l'application.
+Do not add protected CNED documents, children’s personal information, large model files, or generated artifacts to Git without checking rights and necessity. Family documents should remain in application-managed local storage by default.

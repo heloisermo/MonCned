@@ -1,33 +1,33 @@
-﻿# Roadmap de validation
+# Validation Roadmap
 
-## Phase 0 — Faisabilité
+## Phase 0 — Feasibility
 
-- Confirmer l'ordinateur et les appareils cibles.
-- Évaluer extraction documentaire, voix française, traduction français-russe et explications adaptées à l'âge.
-- Examiner des documents CNED réels dans un cadre autorisé.
-- Comparer les licences, besoins mémoire, stockage, vitesse et qualité.
-- Décider de l'architecture après ces mesures.
+- Confirm target computers and devices.
+- Evaluate document extraction, French speech, French-to-Russian translation, and age-appropriate explanations.
+- Review real CNED materials in an authorized setting.
+- Compare licenses, memory and storage needs, speed, and quality.
+- Choose the architecture based on these measurements.
 
-## Phase 1 — MVP lecteur hors ligne
+## Phase 1 — Offline reader MVP
 
-- Bibliothèque et import PDF/texte.
-- Affichage fidèle du texte et progression locale.
-- Lecture audio locale, au minimum par phrase.
-- Sélection de mots, prononciation, traduction contextualisée et explication.
-- Cache local et vérification de fonctionnement après redémarrage sans réseau.
+- Add a library and PDF/text import.
+- Display extracted text faithfully and save reading progress locally.
+- Add local audio playback, at least sentence by sentence.
+- Add word selection, pronunciation, contextual translation, and explanations.
+- Cache required resources and verify operation after restarting without a network connection.
 
-## Phase 2 — Ressources CNED
+## Phase 2 — CNED resources
 
-- Indexation et navigation dans les recueils.
-- Recherche par titre, auteur, page et contenu.
-- Références aux pages originales et corrections manuelles.
+- Index and navigate reading collections.
+- Search by title, author, page, and content.
+- Preserve references to original pages and allow corrections.
 
-## Phase 3 — Activités et accompagnement parent
+## Phase 3 — Activities and parent support
 
-- Import des cahiers d'activités et métadonnées scolaires.
-- Associations exercice-texte avec confiance et validation manuelle.
-- Traduction des consignes et interface parent en russe.
+- Import activity workbooks and educational metadata.
+- Link exercises to readings with confidence indicators and manual review.
+- Translate instructions and provide a Russian-language parent interface.
 
-## Phases ultérieures
+## Later phases
 
-Préparation de contenus avant traversée, services en ligne facultatifs, profils et outils pédagogiques complémentaires.
+Prepare content before travel, consider optional online services, and add further profiles and learning tools.

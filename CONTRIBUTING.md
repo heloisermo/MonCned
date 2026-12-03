@@ -1,3 +1,5 @@
-﻿# Contribuer
+# Contributing
 
-Avant de choisir ou d'ajouter une dépendance, un modèle ou un service cloud, documenter son rôle, sa licence, ses besoins matériels et son comportement hors ligne. Garder les documents familiaux et scolaires protégés hors du dépôt.
+Before adding a dependency, model, or cloud service, document its purpose, license, hardware requirements, privacy implications, and offline behavior. Keep protected family and school documents out of the repository.
+
+Write source-code comments and contributor-facing documentation in English. Keep product interface copy in the language intended for the user; the current prototype interface is French.
